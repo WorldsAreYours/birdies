@@ -25,3 +25,9 @@ npm-debug.log*
 # Python bytecode from the curation helper scripts
 __pycache__/
 *.pyc
+
+# Local virtualenvs, dependency installs and build caches
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
